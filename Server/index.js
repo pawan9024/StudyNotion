@@ -25,7 +25,10 @@ const fileUpload=require("express-fileupload");
  app.use(cookieParser());
  app.use(
     cors({
-        origin:"https://study-notion-2rqi.vercel.app",
+         origin: [
+      "http://localhost:3000",               // local dev
+    //   "https://study-notion-2rqi.vercel.app" // deployed frontend
+    ],
         credentials:true,
     })
  )
